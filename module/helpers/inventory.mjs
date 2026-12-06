@@ -15,7 +15,7 @@
 import { ITEM_SIZES, CONTAINER_TYPES, CARRY_MODES, DRAW_ACTIONS, UNITS_PER_SLOT } from "./inventory-config.mjs";
 
 /** Fractions of a slot, indexed by leftover sixths. */
-const FRACTIONS = ["", "⅙", "⅓", "½", "⅔", "⅚"];
+const FRACTIONS = ["", "¹⁄₁₆", "⅛", "³⁄₁₆", "¼", "⁵⁄₁₆", "⁷⁄₁₆", "½", "⁹⁄₁₆", "⅝", "¹¹⁄₁₆", "¾", "¹³⁄₁₆", "⅞", "¹⁵⁄₁₆"];
 
 /**
  * Show an amount of units as slots: 8 units -> "1⅓", 3 units -> "½", 12 units -> "2".

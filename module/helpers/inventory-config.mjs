@@ -10,7 +10,7 @@
  * 3 tiny items = 1 slot, 2 small items = 1 slot. Adding up whole numbers never has rounding errors,
  * which adding 0.333 three times would.
  */
-export const UNITS_PER_SLOT = 6;
+export const UNITS_PER_SLOT = 16;
 
 /**
  * Item sizes.
@@ -18,12 +18,13 @@ export const UNITS_PER_SLOT = 6;
  *   rank   Bigger number = bigger item. Used to check whether an item fits in a container.
  */
 export const ITEM_SIZES = {
-  tiny:        { units: 2,  rank: 1, label: "LORD_OF_THE_MYSTERIES.Inventory.Sizes.tiny" },        // match box, paper figurine, pen, candle
-  small:       { units: 3,  rank: 2, label: "LORD_OF_THE_MYSTERIES.Inventory.Sizes.small" },       // notebook, tarot deck, charm, necklace
-  smallMedium: { units: 6,  rank: 3, label: "LORD_OF_THE_MYSTERIES.Inventory.Sizes.smallMedium" }, // knife, potion, purse, revolver (rulebook: a purse takes 1 slot)
-  medium:      { units: 12, rank: 4, label: "LORD_OF_THE_MYSTERIES.Inventory.Sizes.medium" },      // sword, rifle, large bottle of wine
-  mediumLarge: { units: 18, rank: 5, label: "LORD_OF_THE_MYSTERIES.Inventory.Sizes.mediumLarge" }, // steam rifle, longbow, sniper rifle
-  large:       { units: 24, rank: 6, label: "LORD_OF_THE_MYSTERIES.Inventory.Sizes.large" },       // giant weapon, full body armor
+  negligible:  { units: 1,  rank: 0, label: "LORD_OF_THE_MYSTERIES.Inventory.Sizes.negligible"},
+  tiny:        { units: 4,  rank: 1, label: "LORD_OF_THE_MYSTERIES.Inventory.Sizes.tiny" },        // match box, paper figurine, pen, candle
+  small:       { units: 8,  rank: 2, label: "LORD_OF_THE_MYSTERIES.Inventory.Sizes.small" },       // notebook, tarot deck, charm, necklace
+  smallMedium: { units: 16,  rank: 3, label: "LORD_OF_THE_MYSTERIES.Inventory.Sizes.smallMedium" }, // knife, potion, purse, revolver (rulebook: a purse takes 1 slot)
+  medium:      { units: 32, rank: 4, label: "LORD_OF_THE_MYSTERIES.Inventory.Sizes.medium" },      // sword, rifle, large bottle of wine
+  mediumLarge: { units: 48, rank: 5, label: "LORD_OF_THE_MYSTERIES.Inventory.Sizes.mediumLarge" }, // steam rifle, longbow, sniper rifle
+  large:       { units: 64, rank: 6, label: "LORD_OF_THE_MYSTERIES.Inventory.Sizes.large" },       // giant weapon, full body armor
 };
 
 /** How a gear item is carried. Held and worn items count toward Strength but not toward pockets. */

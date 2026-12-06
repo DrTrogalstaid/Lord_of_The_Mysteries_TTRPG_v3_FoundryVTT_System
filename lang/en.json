@@ -869,6 +869,7 @@
       "SkillUsedHint": "Drop the skill this item's actions roll with (e.g. Pistol)",
       "NoSkill": "None: its actions can't be rolled from the sheet",
       "Sizes": {
+        "negligible": "Negligible (¹⁄₁₆ slot)",
         "tiny": "Tiny (⅓ slot)",
         "small": "Small (½ slot)",
         "smallMedium": "Small-medium (1 slot)",
